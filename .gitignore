@@ -11,3 +11,7 @@ node_modules/
 # Logs
 npm-debug.log*
 pnpm-debug.log*
+
+# Lock files (use npm)
+pnpm-lock.yaml
+yarn.lock
