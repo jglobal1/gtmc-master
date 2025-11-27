@@ -1,0 +1,13 @@
+# Local env files
+.env.local
+.env.*.local
+
+# Next build output
+.next/
+
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+pnpm-debug.log*
